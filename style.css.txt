@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terima Kasih</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Logo belakang -->
+    <img src="images/logo-belakang.png" class="logo-back" alt="Logo Belakang">
+    <!-- Logo depan berpusing -->
+    <img src="images/logo-depan.png" class="logo-front" alt="Logo Depan">
+    <!-- Ucapan -->
+    <div class="message">
+      <p>Terima kasih kerana scan QR ini</p>
+      <p class="unit">PUSAT LATIHAN PEPERANGAN KHUSUS</p>
+    </div>
+  </div>
+</body>
+</html>
